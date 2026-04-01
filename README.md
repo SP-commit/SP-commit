@@ -1,16 +1,20 @@
-## Hi there 👋
+👋 Hi, I'm Sonal Pardeshi
 
-<!--
-**SP-commit/SP-commit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Program Manager building and experimenting with AI-driven products to solve real-world problems.
 
-Here are some ideas to get you started:
+💡 What I'm doing:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Applying product thinking to design and iterate on AI-powered solutions
+* Building hands-on projects using LLMs, APIs, and data
+* Exploring how AI can improve decision-making, automation, and user experience
+
+🚀 Focus:
+
+* Developing a portfolio of AI products demonstrating end-to-end ownership
+* Solving meaningful user problems with measurable impact
+* Continuously learning by building and shipping
+
+🛠️ Tech I'm exploring:
+Python | APIs | LLMs | Prompt Engineering | Data Analysis
+
+📌 This repository captures my work, experiments, and learnings as I build at the intersection of AI, product, and execution.
